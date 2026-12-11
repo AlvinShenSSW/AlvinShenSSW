@@ -6,7 +6,7 @@
 
 💻 I work at SSW https://www.ssw.com.au/people/alvin-shen
 
-🌱 I’m currently using Claude/Codex/Kimi/Deepseek to code.
+🌱 I’m currently using Gemini/Claude/Codex/Kimi/Deepseek to code.
 
 ⚡ I'm Chinese Australian crazy about Japanese culture. I can speak English, Chinese and Japanese. 
 
